@@ -1,0 +1,26 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Ensayo de Historia",
+      "subject": "Historia",
+      "dueDate": "2023-12-20",
+      "priority": "Alta",
+      "description": "Redactar ensayo sobre la Revolución Industrial",
+      "status": "Pendiente",
+      "createdAt": "2023-12-10T10:00:00Z",
+      "updatedAt": "2023-12-10T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Ejercicios de Matemáticas",
+      "subject": "Matemáticas",
+      "dueDate": "2023-12-23",
+      "priority": "Media",
+      "description": "Resolver problemas de álgebra lineal",
+      "status": "Pendiente",
+      "createdAt": "2023-12-09T14:00:00Z",
+      "updatedAt": "2023-12-09T14:00:00Z"
+    }
+  ]
+}

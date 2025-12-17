@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Tareas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Gestor de Tareas</h1>
+            <p>Estudiante: Genesis Masiel Mejía Matos</p>
+        </header>
+
+        <div class="main">
+            <div class="left-panel">
+                <h2>➕ Nueva Tarea</h2>
+                <form id="task-form">
+                    <input type="hidden" id="task-id" value="">
+                    
+                    <div class="form-group">
+                        <label>Título *</label>
+                        <input type="text" id="task-title" placeholder="Nombre de la tarea" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Materia *</label>
+                        <select id="task-subject" required>
+                            <option value="">Seleccionar</option>
+                            <option>Matemáticas</option>
+                            <option>Literatura</option>
+                            <option>Historia</option>
+                            <option>Ciencias</option>
+                            <option>Informática</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Fecha de Entrega *</label>
+                        <input type="date" id="task-due-date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Prioridad *</label>
+                        <select id="task-priority" required>
+                            <option value="">Seleccionar</option>
+                            <option>Baja</option>
+                            <option>Media</option>
+                            <option>Alta</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Descripción</label>
+                        <textarea id="task-description" rows="3" placeholder="Detalles..."></textarea>
+                    </div>
+                    
+                    <div class="buttons">
+                        <button type="submit" id="save-btn" class="btn primary">💾 Guardar</button>
+                        <button type="button" id="cancel-btn" class="btn secondary">❌ Cancelar</button>
+                    </div>
+                </form>
+
+                <div class="stats">
+                    <h2>📊 Resumen</h2>
+                    <div class="stat-cards">
+                        <div class="stat">
+                            <span id="total-tasks">0</span>
+                            <small>Total</small>
+                        </div>
+                        <div class="stat">
+                            <span id="pending-tasks">0</span>
+                            <small>Pendientes</small>
+                        </div>
+                        <div class="stat">
+                            <span id="high-priority">0</span>
+                            <small>Alta Prioridad</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="controls">
+                    <h2>📋 Mis Tareas</h2>
+                    <div class="filters">
+                        <select id="filter-subject">
+                            <option value="">Todas las materias</option>
+                            <option>Matemáticas</option>
+                            <option>Literatura</option>
+                            <option>Historia</option>
+                            <option>Ciencias</option>
+                            <option>Informática</option>
+                        </select>
+                        
+                        <select id="filter-priority">
+                            <option value="">Todas las prioridades</option>
+                            <option>Alta</option>
+                            <option>Media</option>
+                            <option>Baja</option>
+                        </select>
+                        
+                        <select id="sort-by">
+                            <option value="date">Ordenar por fecha</option>
+                            <option value="priority">Ordenar por prioridad</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="tasks-grid" id="tasks-grid">
+                    <div class="empty">
+                        <p>📭 No hay tareas</p>
+                        <p>Añade tu primera tarea usando el formulario</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Sistema de Gestión de Tareas - IMASI-T-INF-6A-2025-26</p>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title">Detalles</h2>
+            <div id="modal-body"></div>
+            <div class="modal-buttons">
+                <button id="edit-modal-btn" class="btn primary">✏️ Editar</button>
+                <button id="close-modal-btn" class="btn secondary">❌ Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
